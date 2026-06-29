@@ -1,0 +1,138 @@
+[
+  {
+    "id": "prod-apex-001",
+    "name": "Apex Pro Wireless Mechanical Keyboard",
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 1042 },
+    "priceCents": 19999,
+    "keywords": ["keyboard", "gaming", "wireless", "tech", "Electronics"]
+  },
+  {
+    "id": "prod-apex-002",
+    "name": "AuraGlow Smart Ambient Light Strip",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 834 },
+    "priceCents": 5999,
+    "keywords": ["lighting", "smart home", "rgb", "Electronics", "Home & Furniture"]
+  },
+  {
+    "id": "prod-apex-003",
+    "name": "Nova 7 Noise Cancelling Headphones",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 5, "count": 2105 },
+    "priceCents": 34999,
+    "keywords": ["audio", "headphones", "wireless", "noise cancelling", "Electronics", "Offer Zone"]
+  },
+  {
+    "id": "prod-apex-004",
+    "name": "Nexus 4K UltraWide Curved Monitor",
+    "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 450 },
+    "priceCents": 89900,
+    "keywords": ["monitor", "display", "gaming", "4k", "Electronics"]
+  },
+  {
+    "id": "prod-apex-009",
+    "name": "Samsung 55-inch 4K Smart TV",
+    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 5300 },
+    "priceCents": 54000,
+    "keywords": ["tv", "television", "smart tv", "TVs & Appliances"]
+  },
+  {
+    "id": "prod-apex-010",
+    "name": "LG Double Door Refrigerator",
+    "image": "https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4, "count": 1200 },
+    "priceCents": 25000,
+    "keywords": ["fridge", "appliance", "TVs & Appliances"]
+  },
+  {
+    "id": "prod-apex-011",
+    "name": "Classic Men's White Sneakers",
+    "image": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 890 },
+    "priceCents": 4999,
+    "keywords": ["shoes", "sneakers", "footwear", "Men", "Offer Zone"]
+  },
+  {
+    "id": "prod-apex-012",
+    "name": "Men's Slim Fit Denim Jacket",
+    "image": "https://images.unsplash.com/photo-1495105787522-5334e3ffa0eb?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4, "count": 345 },
+    "priceCents": 8999,
+    "keywords": ["clothing", "jacket", "denim", "Men"]
+  },
+  {
+    "id": "prod-apex-013",
+    "name": "Women's Floral Summer Dress",
+    "image": "https://images.unsplash.com/photo-1515347619362-72b38b4d081b?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 2100 },
+    "priceCents": 7500,
+    "keywords": ["clothing", "dress", "floral", "Women"]
+  },
+  {
+    "id": "prod-apex-014",
+    "name": "Women's Leather Handbag",
+    "image": "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 5, "count": 980 },
+    "priceCents": 12999,
+    "keywords": ["bag", "handbag", "accessories", "Women", "Offer Zone"]
+  },
+  {
+    "id": "prod-apex-015",
+    "name": "Baby Stroller & Car Seat Combo",
+    "image": "https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 550 },
+    "priceCents": 24000,
+    "keywords": ["baby", "stroller", "kids", "Baby & Kids"]
+  },
+  {
+    "id": "prod-apex-016",
+    "name": "Kids Educational Building Blocks",
+    "image": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 5, "count": 1200 },
+    "priceCents": 2999,
+    "keywords": ["toys", "kids", "blocks", "Baby & Kids"]
+  },
+  {
+    "id": "prod-apex-017",
+    "name": "Modern Minimalist Sofa Set",
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 310 },
+    "priceCents": 85000,
+    "keywords": ["sofa", "furniture", "living room", "Home & Furniture"]
+  },
+  {
+    "id": "prod-apex-018",
+    "name": "Wooden Dining Table with 6 Chairs",
+    "image": "https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4, "count": 150 },
+    "priceCents": 45000,
+    "keywords": ["table", "dining", "furniture", "Home & Furniture"]
+  },
+  {
+    "id": "prod-apex-019",
+    "name": "Pro Tennis Racket with Cover",
+    "image": "https://images.unsplash.com/photo-1622279457486-640c4343164c?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4.5, "count": 420 },
+    "priceCents": 6500,
+    "keywords": ["tennis", "racket", "sports", "Sports, Books & More"]
+  },
+  {
+    "id": "prod-apex-020",
+    "name": "The Great Gatsby - Hardcover Edition",
+    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 5, "count": 8900 },
+    "priceCents": 999,
+    "keywords": ["book", "reading", "novel", "Sports, Books & More", "Offer Zone"]
+  },
+  {
+    "id": "prod-apex-021",
+    "name": "Delhi to Mumbai Flight Voucher",
+    "image": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&q=80&w=800",
+    "rating": { "stars": 4, "count": 125 },
+    "priceCents": 55000,
+    "keywords": ["flight", "travel", "voucher", "ticket", "Flights"]
+  }
+]
